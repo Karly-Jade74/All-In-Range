@@ -3,8 +3,6 @@ import java.util.ArrayList;
 public class Main {
     public static ArrayList<Integer> getInRange(ArrayList<Integer> list, int min, int max) {
         ArrayList<Integer> result = new ArrayList<>();
-
-        // Iterate through the list and add elements that fall within the range [min, max]
         for (int num : list) {
             if (num >= min && num <= max) {
                 result.add(num);
